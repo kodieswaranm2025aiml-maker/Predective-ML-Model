@@ -1,0 +1,75 @@
+PREDICTIVE MODELING PROJECT — MODEL REPORT
+==================================================
+
+Dataset : data/student_data.csv
+Samples : 500  (Train: 400, Test: 100)
+Target  : passed (0 = Fail, 1 = Pass)
+
+──────────────────────────────────────────────────
+MODEL RESULTS
+──────────────────────────────────────────────────
+
+Logistic Regression
+  Test Accuracy  : 93.00%
+  CV  Accuracy   : 88.75% ± 2.09%
+  ROC-AUC        : 0.9892
+
+  Classification Report:
+                  precision    recall  f1-score   support
+    
+            Fail       0.94      0.92      0.93        50
+            Pass       0.92      0.94      0.93        50
+    
+        accuracy                           0.93       100
+       macro avg       0.93      0.93      0.93       100
+    weighted avg       0.93      0.93      0.93       100
+    
+
+Decision Tree
+  Test Accuracy  : 85.00%
+  CV  Accuracy   : 81.50% ± 3.10%
+  ROC-AUC        : 0.8902
+
+  Classification Report:
+                  precision    recall  f1-score   support
+    
+            Fail       0.83      0.88      0.85        50
+            Pass       0.87      0.82      0.85        50
+    
+        accuracy                           0.85       100
+       macro avg       0.85      0.85      0.85       100
+    weighted avg       0.85      0.85      0.85       100
+    
+
+Random Forest
+  Test Accuracy  : 95.00%
+  CV  Accuracy   : 86.50% ± 2.67%
+  ROC-AUC        : 0.9812
+
+  Classification Report:
+                  precision    recall  f1-score   support
+    
+            Fail       0.96      0.94      0.95        50
+            Pass       0.94      0.96      0.95        50
+    
+        accuracy                           0.95       100
+       macro avg       0.95      0.95      0.95       100
+    weighted avg       0.95      0.95      0.95       100
+    
+
+──────────────────────────────────────────────────
+BEST MODEL  : Random Forest  (95.00% accuracy)
+──────────────────────────────────────────────────
+
+Feature Importance (Random Forest, top features):
+  study_hours          0.3803
+  prev_score           0.2394
+  attendance           0.1317
+  internet_hrs         0.0739
+  sleep_hours          0.0701
+  assignments          0.0655
+  parent_edu           0.0282
+  part_time_job        0.0109
+
+Plots saved in: outputs/plots/
+Models saved in: models/
